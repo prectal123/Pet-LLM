@@ -1,0 +1,46 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# ===== Virtual Environment =====
+venv/
+.env/
+.env.*
+
+# ===== VS Code =====
+.vscode/
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Models / Weights =====
+models/
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.safetensors
+
+# ===== HuggingFace / Cache =====
+.cache/
+hf_cache/
+huggingface/
+
+# ===== Logs / Outputs =====
+logs/
+outputs/
+*.log
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
